@@ -1,5 +1,6 @@
 Update Schema:
 1. Publish to Azure gemäss tutorial. (oben) 
+https://github.com/micmuller/BloodLevelManagerDok/wiki/Azure-Publish
 
 
 Seed Data durch erzwingen von neuer Datenbank:
