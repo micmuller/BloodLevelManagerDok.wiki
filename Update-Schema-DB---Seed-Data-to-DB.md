@@ -1,5 +1,5 @@
 Update Schema:
-1. Publish to Azure gemäss tutorial. (oben)
+1. Publish to Azure gemäss tutorial. (oben) 
 
 
 Seed Data durch erzwingen von neuer Datenbank:
